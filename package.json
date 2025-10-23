@@ -1,0 +1,23 @@
+{
+  "name": "medscribe-demo-app",
+  "version": "1.0.0",
+  "description": "Minimal Node.js Express app for DevOps CI/CD testing",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "echo 'No tests yet' && exit 0"
+  },
+  "keywords": [
+    "express",
+    "devops",
+    "demo"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
